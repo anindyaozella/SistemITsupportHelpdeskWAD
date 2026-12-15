@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # IT Support Helpdesk - Laravel 12
 
 Project ini mengembangkan contoh Modul Teknisi / Support Staff menggunakan Laravel 12 dan MySQL.
@@ -30,3 +31,7 @@ Password: password123
 - Data teknisi: tambah, lihat, cari, edit, dan hapus.
 - Master keahlian: Network, Database, Hardware, Software.
 - Database MySQL melalui migration dan seeder Laravel.
+=======
+# SistemITsupportHelpdeskWAD
+Kelompok 12
+>>>>>>> 42774b74c1ee311129c489a5809a9cf4c79a5240
